@@ -1,0 +1,3 @@
+# Article 11: Obtaining of evidence and information
+
+11. The provisions of Schedule 2 to this Order shall have effect in order to facilitate the obtaining, by or on behalf of the Governor, of evidence and information for the purpose of securing compliance with or detecting evasion of this Order and in order to facilitate the obtaining, by or on behalf of the Governor, of evidence of the commission of an offence under this Order or, with respect to any of the matters regulated by this Order, of an offence relating to customs or of an offence against any provision of law with respect to similar matters that is for the time being in force in any territory to which this Order extends.
