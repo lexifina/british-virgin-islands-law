@@ -1,0 +1,5 @@
+# Article 9: Ascertainment of Third Party Rights to Petroleum or Petroleum products
+
+9. (1) Where the Governor is satisfied that an Iraqi person is entitled to petroleum or petroleum products in the Territory he may, for the purpose of ascertaining whether such petroleum or petroleum products may be subject to or required to satisfy the rights of a third party at the time of the adoption of the resolution, publish a notice in the Gazette inviting any person who considers that the petroleum or petroleum products or any part thereof is or are subject to or required to satisfy his rights to make representations in writing to the Governor within such period of not less than 21 days beginning on the day on which the notice is published as may be specified in the notice and stating that, if the person so requests, he shall be afforded an opportunity of being heard by the Governor.
+
+(2) No notice shall be given under paragraph (1) until the Governor has notified his decision under article 16(1) to any person holding petroleum or petroleum products to which the decision applies and to any other person who has made representations under article 7.
