@@ -1,0 +1,21 @@
+# Article 6
+
+6. (1) A person commits an offence if he—
+
+(a) invites another to provide money or other property, and
+
+(b) intends that it should be used, or has reasonable cause to suspect that it may be used, for the purposes of terrorism.
+
+(2) A person commits an offence if he—
+
+(a) receives money or other property, and
+
+(b) intends that it should be used, or has reasonable cause to suspect that it may be used, for the purposes of terrorism.
+
+(3) A person commits an offence if he—
+
+(a) provides money or other property, and
+
+(b) knows or has reasonable cause to suspect that it will or may be used for the purposes of terrorism.
+
+(4) In this article a reference to the provision of money or other property is a reference to its being given, lent or otherwise made available, whether or not for consideration.
