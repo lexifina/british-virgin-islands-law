@@ -1,0 +1,3 @@
+# Article 91
+
+91. The person in charge of an aerodrome provided with means of two-way radio communication shall not cause or permit any call sign to be used for a purpose other than a purpose for which that call sign has been notified.
