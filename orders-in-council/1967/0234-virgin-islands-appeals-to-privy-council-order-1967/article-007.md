@@ -1,0 +1,3 @@
+# Article 7: Stay of execution
+
+7. Where the decision appealed from requires the appellant to pay money or do any act, the Court shall have power, when granting leave to appeal, either to direct that the said decision shall be carried into execution or that the execution thereof shall be suspended pending the appeal, as to the Court shall seem just, and in case the Court shall direct the said decision to be carried into execution, the person in whose favour it was given shall, before the execution thereof, enter into good and sufficient security to the satisfaction of the Court, for the due performance of such Order as Her Majesty in Council shall think fit to make thereon.
