@@ -1,0 +1,25 @@
+# SCHEDULE 1 TERRITORIES TO WHICH THE ORDER EXTENDS
+
+Anguilla
+
+British Antarctic Territory
+
+British Indian Ocean Territory
+
+Cayman Islands
+
+Falkland Islands
+
+Montserrat
+
+Pitcairn, Henderson, Ducie and Oeno Islands
+
+St. Helena and Dependencies
+
+South Georgia and South Sandwich Islands
+
+The Sovereign Base Areas of Akrotiri and Dhekelia in the Island of Cyprus
+
+Turks and Caicos Islands
+
+Virgin Islands
