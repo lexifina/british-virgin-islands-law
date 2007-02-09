@@ -1,0 +1,27 @@
+# SCHEDULE 2 APPLICATION OF ARTICLE 15 TO THE SOVEREIGN BASE AREAS OF AKROTIRI AND DHEKELIA IN THE ISLAND OF CYPRUS
+
+1. Any person who commits an offence under article 3, 4, 5 or 6(3), or paragraph 5(b) or (d) of Schedule 3, shall be liable on conviction—
+
+(a) if tried on information before the Senior Judge’s Court, to imprisonment for a term not exceeding seven years, or to a fine, or to both;
+
+(b) if tried before the Judge’s Court, to imprisonment for a term not exceeding six months, or to a fine not exceeding £5,000 or its equivalent, or to both.
+
+2. Any person who commits an offence under article 8(1) or (2), 9(4), or 13(3)(b)(ii) is guilty of a misdemeanour and shall be liable on conviction to imprisonment for a term not exceeding two years, or to a fine of any amount or both., and on summary conviction to a fine not exceeding £5,000 or its equivalent, or to both.
+
+3. Any person who commits an offence under article 13(3)(a), (b)(i) or (c), or paragraph (5)(a) or (c) of Schedule 3, is guilty of a misdemeanour and shall be liable on conviction to imprisonment for a term not exceeding six months, or to a fine not exceeding £5,000 or its equivalent or to both.
+
+4. Any person who commits an offence under article 7 or 9(3) is guilty of a misdemeanour and shall be liable on conviction to a fine not exceeding £5,000 or its equivalent.
+
+5. Where a body corporate is guilty of an offence under this Order, and that offence is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of an officer, he, as well as the body corporate, shall be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
+
+6. Proceedings for a misdemeanour under this Order, being an offence alleged to have been committed outside the Territory, may be instituted at any time not later than 12 months from the date on which the person charged first enters the Territory after committing the offence.
+
+7. Proceedings against any person for an offence under this Order may be taken before the appropriate court in the Territory having jurisdiction in the place where that person is for the time being.
+
+8. No proceedings for an offence under this Order shall be instituted in the Territory except by or with the consent of the principal public officer of the Territory having responsibility for criminal prosecutions:
+
+9. Irrespective of whether such consent has been obtained, paragraph (8) does not prevent—
+
+(a) the arrest, or the issue or execution of a warrant for the arrest, of any person in respect of such an offence;
+
+(b) remand in custody or on bail of any person charged with such an offence.
