@@ -1,0 +1,7 @@
+# Article 54
+
+54. (1) An aircraft registered elsewhere than in the Territory shall not fly in designated required navigation performance airspace in the Territory unless it is equipped with area navigation systems so as to comply with the law of the country in which the aircraft is registered insofar as that law requires it to be so equipped when flying within designated required navigation performance airspace.
+
+(2) The navigation equipment required by paragraph (1) shall be capable of being operated so as to enable the aircraft to maintain the navigation performance capability notified in respect of the airspace in which the aircraft is flying, and it is so operated.
+
+(3) An aircraft need not comply with the requirements of paragraph (2) where the flight has been authorised by the appropriate air traffic control unit notwithstanding the lack of compliance and provided that the aircraft complies with any instructions the air traffic control unit may give in the particular case.
