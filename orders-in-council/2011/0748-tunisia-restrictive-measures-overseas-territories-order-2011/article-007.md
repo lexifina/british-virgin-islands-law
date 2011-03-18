@@ -1,0 +1,9 @@
+# Article 7
+
+7. Any person who participates knowingly and intentionally, in activities the object or effect of which is, directly or indirectly, to—
+
+(a) circumvent a prohibition in article 4(1) or 5(1); or
+
+(b) enable or facilitate the commission of an offence under article 4(2) or 5(2),
+
+shall be guilty of an offence under this Order.
