@@ -1,0 +1,6 @@
+47. Where any declaration or statement made by a deceased person which is
+admissible in evidence, or any deposition, is proved, all matters may be proved
+in order to contradict it, or in order to impeach the credibility of the person by
+whom it was made which might have been proved if that person had been called
+as a witness, and had denied upon cross-examination the truth of the matter
+suggested.

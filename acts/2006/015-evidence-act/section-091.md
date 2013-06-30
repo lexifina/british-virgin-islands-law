@@ -1,0 +1,17 @@
+Exceptions
+91. (1) Subject to section 92, section 90(1) does not prevent the admission or
+use of evidence of the grant of probate, letters of administration or like order of a
+court to prove—
+(a) the death or date of death of the person concerned; or
+(b) the due execution of the testamentary document concerned.
+(2) Subject to section 92, in civil proceedings, section 90(1) does not
+prevent the admission or use of evidence that a party, or a person through or
+under whom a party claims, has been convicted of an offence, not being a
+conviction—
+(a) in respect of which a review or appeal, however described, has
+been instituted but not finally determined;
+(b) that has been quashed or set aside; or
+(c) in respect of which a pardon has been given.
+(3) Where, by virtue of subsection (1) or (2), section 90(1) does not
+prevent the admission or use of evidence, the hearsay rule and the opinion rule
+do not prevent the admission or use of that evidence.
