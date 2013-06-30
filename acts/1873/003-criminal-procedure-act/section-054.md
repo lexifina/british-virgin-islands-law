@@ -1,0 +1,5 @@
+Procedure where person indicted appears on arraignment to be insane
+54. If an accused person appears, on arraignment, to be insane, the court may
+order a jury to be empanelled to try the sanity of such person, and the jury shall
+thereupon, after hearing evidence for that purpose, find whether such person is or
+is not insane and unfit to take his or her trial.
