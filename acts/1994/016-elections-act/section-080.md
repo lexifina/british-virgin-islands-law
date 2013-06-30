@@ -1,0 +1,4 @@
+Expenses of elections
+80. All expenses properly incurred by, and all remuneration and travelling
+allowances payable to, officers under this Act shall be defrayed out of the
+general revenue of the Territory.
