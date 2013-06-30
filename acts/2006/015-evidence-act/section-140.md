@@ -1,0 +1,8 @@
+140. Where—
+(a) a document has been attached to an object or a writing has been
+placed on a document or object; or
+(b) the document or writing so attached or placed may reasonably be
+supposed to have been so attached or placed in the course of a
+business,
+it shall be presumed, unless the contrary is proved, that the ownership or the
+origin of the object or document is as stated in the document or writing.

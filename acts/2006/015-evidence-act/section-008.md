@@ -1,0 +1,9 @@
+Witnesses
+8. Unless a contrary intention appears—
+(a) a reference in this Act to a witness includes a reference to a party
+giving evidence; and
+(b) a reference in this Act to a witness who has been called by a party
+to give evidence includes a reference to the party giving evidence.
+
+PART III
+APPLICATION

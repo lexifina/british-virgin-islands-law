@@ -1,0 +1,8 @@
+Application of this Part
+93. (1) This Part does not apply in relation to evidence that relates only to the
+credibility of a witness.
+(2) This Part does not apply so far as proceedings relate to bail.
+(3) This Part does not apply in relation to evidence of the character,
+reputation or conduct of a person, or in relation to evidence of a tendency that a
+person has or had, if that character, reputation, conduct or tendency, respectively,
+is a fact in issue.
