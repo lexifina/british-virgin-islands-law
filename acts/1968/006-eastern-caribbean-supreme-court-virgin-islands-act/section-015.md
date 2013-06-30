@@ -1,0 +1,11 @@
+Equitable defences
+15. If a defendant claims to be entitled to an equitable estate or right, or to
+relief upon an equitable ground against any deed, instrument or contract or
+against any right, title or claim asserted by any plaintiff or petitioner in the cause
+or matter or alleges any ground of equitable defence to the claim of the plaintiff
+or petitioner, the court or Judge shall give to every equitable estate, right or
+ground of relief so claimed, and to every equitable defence such and the same
+effect by way of defence against the claim of the plaintiff or petitioner as the
+High Court of Justice in England would give if the like matters had been relied
+on by way of defence in any suit or proceeding instituted in that Court for the
+like purpose.
