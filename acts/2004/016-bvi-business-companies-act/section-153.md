@@ -1,0 +1,27 @@
+Application for portfolio liquidation order
+153. (1) An application for a portfolio liquidation order in respect of a
+segregated portfolio of a segregated portfolio company may be made by—
+(a) the company;
+(b) the directors of the company;
+(c) any creditor of the company in respect of that segregated
+portfolio;
+(d) any holder of segregated portfolio shares in respect of that
+segregated portfolio; or
+(e) the Commission.
+(2) Notice of an application to the Court for a portfolio liquidation order
+in respect of a segregated portfolio of a segregated portfolio company shall be
+served upon—
+(a) the company;
+(b) the Commission; and
+(c) such other persons, if any, as the Court may direct, each of whom
+shall be given an opportunity of making representations to the
+Court before the order is made.
+(3) The Court, on hearing an application—
+
+(a) for a portfolio liquidation order; or
+(b) for leave, pursuant to section 152(7), to pass a resolution
+appointing a liquidator, may, instead of making the order sought
+or dismissing the application, make an interim order or adjourn
+the hearing, conditionally or unconditionally.
+(4) The Court may make a portfolio liquidation order subject to such
+terms and conditions as it considers appropriate.

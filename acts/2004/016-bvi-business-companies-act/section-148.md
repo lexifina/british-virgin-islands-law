@@ -1,0 +1,14 @@
+Financial statements
+148. The financial statements of a segregated portfolio company shall take into
+account the segregated nature of the company and shall include an explanation
+of—
+(a) the nature of the company;
+(b) how the segregation of the assets and liabilities of the company
+impacts upon members of the company and persons with whom
+the company transacts; and
+(c) the effect that any existing deficit in the assets of one or more
+segregated portfolios of the company has on the general assets of
+the company.
+
+Limitation on transfer of segregated portfolio assets from segregated
+portfolio company

@@ -1,0 +1,8 @@
+Written resolutions
+88. (1) Subject to the memorandum or articles of a company, an action that
+may be taken by members of the company at a meeting of members may also be
+taken by a resolution of members consented to in writing or by telex, telegram,
+cable or other written electronic communication, without the need for any notice.
+(2) A resolution under subsection (1) may consist of several documents,
+including written electronic communications, in like form each signed or
+assented to by one or more members.
