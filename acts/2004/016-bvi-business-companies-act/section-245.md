@@ -1,0 +1,4 @@
+Jurisdiction
+245. For purposes of determining matters relating to title and jurisdiction but
+not for purposes of taxation, the situs of the ownership of shares, debt
+obligations or other securities of a company is in the Virgin Islands.

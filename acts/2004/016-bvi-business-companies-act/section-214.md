@@ -1,0 +1,11 @@
+Appeal
+214. (1) Any person who is aggrieved by the striking of a company off the
+Register under section 213 may, within 90 days of the date of the notice
+published in the Gazette, appeal to the Court.
+(2) Notice of an appeal to the Court under subsection (1) shall be served
+on the Registrar who shall be entitled to appear and be heard at the hearing of the
+appeal.
+(3) The Registrar may, pending an appeal under subsection (1) of any
+person aggrieved by the striking of a company off the Register, suspend the
+operation of the striking off upon such terms as he or she considers appropriate,
+pending the determination of the appeal.

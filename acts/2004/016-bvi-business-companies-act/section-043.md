@@ -1,0 +1,22 @@
+Rectification of register of members
+43. (1) If—
+(a) information that is required to be entered in the register of
+members under section 41 is omitted from the register or
+inaccurately entered in the register; or
+(b) there is unreasonable delay in entering the information in the
+register,
+a member of the company, or any person who is aggrieved by the omission,
+inaccuracy or delay, may apply to the Court for an order that the register be
+rectified, and the Court may either refuse the application, with or without costs
+to be paid by the applicant, or order the rectification of the register, and may
+direct the company to pay all costs of the application and any damages the
+applicant may have sustained. (Amended by Act 26 of 2005)
+(2) The Court may, in any proceedings under subsection (1), determine
+any question relating to the right of a person who is a party to the proceedings to
+have his or her name entered in or omitted from the register of members,
+whether the question arises between—
+(a) 2 or more members or alleged members; or
+(b) between members or alleged members and the company;
+and generally the Court may, in the proceedings, determine any question that
+may be necessary or expedient to be determined for the rectification of the
+register of members.

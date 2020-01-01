@@ -1,0 +1,3 @@
+238. A company continues to be liable for all fees and penalties payable under
+this Act notwithstanding that the name of the company has been struck off the
+Register of Companies.
