@@ -1,0 +1,41 @@
+Correction and Interpretation of Award; Additional Award
+67. (1) Article 33 of the UNCITRAL Model Law, the text of which is
+reproduced below, has effect:
+“Article 33.Correction and interpretation of award; additional award
+(1) Within thirty days of receipt of the award, unless another period of
+time has been agreed upon by the parties—
+(a) a party, with notice to the other party, may request the arbitral
+tribunal to correct in the award any errors in computation, any
+clerical or typographical errors or any errors of similar nature;
+(b) if so agreed by the parties, a party, with notice to the other party,
+may request the arbitral tribunal to give an interpretation of a
+specific point of the award.
+If the arbitral tribunal considers the request to be justified, it shall make
+the correction or give the interpretation within thirty days of receipt of the
+request. The interpretation shall form part of the award.
+(2) The arbitral tribunal may correct any error of the type referred to in
+paragraph (1)(a) of this article on its own initiative within thirty days of
+the date of the award.
+
+(3) Unless otherwise agreed by the parties, a party, with notice to the
+other party, may request, within thirty days of receipt of the award, the
+arbitral tribunal to make an additional award as to claims presented in the
+arbitral proceedings but omitted from the award. If the arbitral tribunal
+considers the request to be justified, it shall make the additional award
+within sixty days.
+(4) The arbitral tribunal may extend, if necessary, the period of time
+within which it shall make a correction, interpretation or an additional
+award under paragraph (1) or (3) of this article.
+(5) The provisions of article 31 shall apply to a correction or
+interpretation of the award or to an additional award.”.
+(2) The arbitral tribunal may make other changes to an arbitral award
+which are necessitated by or consequential on—
+(a) the correction of any error in the award, or
+(b) the interpretation of any point or part of the award,
+under article 33 of the UNCITRAL Model Law, as provided in subsection (1).
+(3) The arbitral tribunal may review an award of costs within thirty days
+of the date of the award if, when making the award, the tribunal was not aware of
+any information relating to costs, including any offer of settlement, which it
+should have taken into account.
+(4) The arbitral tribunal may, on a review under subsection (3), confirm,
+vary or correct the award of costs.

@@ -1,0 +1,11 @@
+Power to make award at any time
+70. (1) Unless otherwise agreed by the parties, an arbitral tribunal has the
+power to make an award at any time.
+(2) The time, if any, limited for making an award, whether under this Act
+or otherwise, may from time to time be extended by order of the Court on the
+application of any party, whether that time has expired or not.
+(3) An order made by the Court under subsection (2) is not subject to
+appeal.
+
+46                               Arbitration Act                             LAW OF
+VIRGIN ISLANDS

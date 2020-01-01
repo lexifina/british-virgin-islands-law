@@ -1,0 +1,11 @@
+International Origin and General Principles
+7. Article 2A of the UNCITRAL Model Law, the text of which is
+reproduced below has effect:
+“Article 2A. International origin and general principles
+(1) In the interpretation of this Law, regard is to be had to its international
+origin and to the need to promote uniformity in its application and the
+observance of good faith.
+
+(2) Questions concerning matters governed by this Law which are not
+expressly stated in it are to be settled in conformity with the general principles
+on which this Law is based.”
