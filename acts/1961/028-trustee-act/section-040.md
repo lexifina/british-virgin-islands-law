@@ -1,0 +1,11 @@
+Retirement of trustee without a new appointment
+40. (1) Where a trustee is desirous of being discharged from the trust, then, if
+such trustee as aforesaid by deed declares that he is desirous of being discharged
+from the trust, and if his co-trustees and such other person, if any, as is
+empowered to appoint trustees, by deed consent to the discharge of the trustee,
+and to the vesting in the co-trustees alone of the trust property, the trustee
+desirous of being discharged shall be deemed to have retired from the trust, and
+shall, by the deed, be discharged therefrom under this Act, without any new
+trustee being appointed in his place. (Amended by Act 7 of 1993)
+(2) Any assurance or thing requisite for vesting the trust property in the
+continuing trustees alone shall be executed or done.
