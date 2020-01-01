@@ -1,0 +1,15 @@
+Award of interest
+77. (1) Unless otherwise agreed by the parties, an arbitral tribunal may, in the
+arbitral proceedings before it, award simple or compound interest from the dates,
+at the rates, and with such rests that the tribunal considers appropriate, subject to
+section 78, for any period ending not later than the date of payment on money—
+(a) awarded by the tribunal in the arbitral proceedings;
+(b) claimed in, and outstanding at the commencement of, the arbitral
+proceedings but paid before the award is made; or
+(c) on costs awarded or ordered by the tribunal in the arbitral
+proceedings.
+(2) A reference in subsection (1)(a) to money awarded by the tribunal
+includes an amount payable in consequence of a declaratory award by the
+tribunal.
+(3) Subsection (1) does not affect any other power of an arbitral tribunal
+to award interest.

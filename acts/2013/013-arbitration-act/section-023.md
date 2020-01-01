@@ -1,0 +1,20 @@
+Grounds for Challenge
+23. Article 12 of the UNCITRAL Model Law, the text of which is reproduced
+below, article 12 of the has effect:
+
+22                              Arbitration Act                            LAW OF
+VIRGIN ISLANDS
+
+“Article 12. Grounds for challenge
+(1) When a person is approached in connection with his possible
+appointment as an arbitrator, he shall disclose any circumstances likely to
+give rise to justifiable doubts as to his impartiality or independence. An
+arbitrator, from the time of his appointment and throughout the arbitral
+proceedings, shall without delay disclose any such circumstances to the
+parties unless they have already been informed of them by him.
+(2) An arbitrator may be challenged only if circumstances exist that give
+rise to justifiable doubts as to his impartiality or independence, or if he
+does not possess qualification agreed to by the parties. A party may
+challenge an arbitrator appointed by him, or in whose appointment he has
+participated, only for reasons of which he becomes aware after the
+appointment has been made.”.
