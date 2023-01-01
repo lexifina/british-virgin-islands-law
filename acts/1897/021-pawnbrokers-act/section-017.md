@@ -1,0 +1,6 @@
+Power to inspect sale book
+17. At any time within three years after the auction at which a pledge pawned
+for above two dollars and forty cents is sold, the holder of the pawn ticket may
+inspect the entry of the sale in the pawnbroker’s book, and in the filled up
+catalogue of the auction (authenticated by the signature of the auctioneer), or in
+either of them.

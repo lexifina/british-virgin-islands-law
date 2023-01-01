@@ -1,0 +1,4 @@
+Pawn tickets to be given for pledges
+10. A pawnbroker shall, on taking a pledge in pawn, give to the pawner a
+pawn ticket, and shall not take a pledge in pawn, unless the pawner takes the
+pawn ticket.
