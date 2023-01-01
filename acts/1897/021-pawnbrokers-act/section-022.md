@@ -1,0 +1,3 @@
+Production of pawn ticket on redemption
+22. A pawnbroker shall not (except as in this Act provided) be bound to
+deliver back a pledge, unless the pawn ticket for it is delivered to him.
