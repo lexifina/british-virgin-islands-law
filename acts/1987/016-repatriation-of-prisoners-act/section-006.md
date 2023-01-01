@@ -1,0 +1,29 @@
+Temporary return
+6. (1) A single warrant under this Act may provide for the transfers of the
+prisoner both out of and into (or into and out of) the Virgin Islands if it appears
+to the Governor that the transfers are to be for the purpose of the temporary
+return of the prisoner either—
+(a) from the Virgin Islands to a country or territory outside the Virgin
+Islands from which he has previously been transferred into the
+Virgin Islands under this Act or any other enactment; or
+(b) to the Virgin Islands from a country or territory outside the Virgin
+Islands to which he has previously been transferred from the
+Virgin Islands under this Act.
+(2) The provisions contained by virtue of section 3(1)(c) in a warrant
+issued for the purpose of the temporary return of the prisoner to a country or
+territory outside the Virgin Islands may, where the prisoner is required when that
+warrant is issued to be detained in accordance with provisions so contained in an
+earlier warrant, require the prisoner to continue, after his return to the Virgin
+Islands, to be detained in accordance with those earlier provisions.
+(3) A warrant containing, with respect to provisions contained in an
+earlier warrant, any requirement referred to in subsection (2) shall provide that
+any period during which the prisoner is out of the part of the Virgin Islands in
+which the provisions contained in the earlier warrant have effect and is in
+custody is to be treated (except to such extent as may be specified in the warrant
+in order that effect may be given to the international arrangements in question)
+as a period during which the prisoner is detained under the provisions contained
+in the earlier warrant.
+(4) The provisions contained by virtue of section 3(1)(c) in a warrant
+issued for the purpose of the temporary return of the prisoner to the Virgin
+Islands may require the prisoner to be detained in accordance with any order
+which on his return will apply in respect of him in pursuance of section 4(2).
