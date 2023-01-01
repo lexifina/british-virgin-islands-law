@@ -1,0 +1,5 @@
+Payment of interest
+12. The interest upon the principal represented by each debenture shall run
+from the day named in that behalf in the debenture, and shall be paid half-yearly
+on the days named in that behalf in the debenture, at the office in London of the
+Crown Agents.

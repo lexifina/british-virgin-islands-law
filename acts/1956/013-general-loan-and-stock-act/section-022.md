@@ -1,0 +1,5 @@
+Payment of drawn debentures
+22. On the day so appointed the Crown Agents shall, at their office in
+London, on demand, pay to the holders of the debentures drawn for repayment
+the principal moneys represented by those debentures, with all interest payable
+thereon up to that day.

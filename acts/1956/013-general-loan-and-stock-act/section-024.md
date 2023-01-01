@@ -1,0 +1,7 @@
+Redeemed debenture to be cancelled
+24. Upon the repayment of the principal moneys represented by any
+debenture, the debenture, with all coupons thereunto belonging, shall be
+delivered up to the Crown Agents, to be by them cancelled and disposed of in
+such manner as the Governor, or the Crown Agents acting on his behalf, may
+decide. Any debenture redeemed by purchase shall likewise be so cancelled and
+disposed of.
