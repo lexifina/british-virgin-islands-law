@@ -1,0 +1,12 @@
+55. (1) Any person making any payment or doing any act, in good faith, in
+pursuance of a power of attorney shall not be liable in respect of the payment or
+act by reason that before the payment or act the donor of the power had died or
+become subject to disability or bankrupt, or had revoked the power, if the fact of
+death, disability, bankruptcy, or revocation was not at the time of the payment or
+act known to the person making or doing the same.
+(2) This section does not affect any right against the payee of any person
+interested in any money so paid; and that person shall have the like remedy
+against the payee as he would have had against the payor if the payment had not
+been made by him.
+(3) This section applies only to payment and acts made and done after the
+31st day of December, 1881.

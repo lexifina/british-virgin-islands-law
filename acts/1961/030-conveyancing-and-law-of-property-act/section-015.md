@@ -1,0 +1,21 @@
+Abolition of technicalities in regard to conveyances and deeds
+15. (1) A conveyance of freehold land to any person without words of
+limitation, or any equivalent expression, shall pass to the grantee the fee simple
+or other the whole interest which the grantor had power to convey in such land,
+unless a contrary intention appears in the conveyance.
+(2) A conveyance of freehold land to a corporation sole by his corporate
+designation without the word “successors” shall pass to the corporation the fee
+simple or other the whole interest which the grantor had power to convey in such
+land, unless a contrary intention appears in the conveyance.
+(3) The foregoing provisions of this section apply only to conveyances
+and deeds executed after the commencement of this Act:
+Provided that in a deed executed after the 31st day of December, 1881, it
+is sufficient—
+(a) in the limitation of an estate in fee simple, to use the words “in fee
+simple” without the word “heirs”;
+(b) in the limitation of an estate tail, to use the words “in tail” without
+the words “heirs of the body”; and
+(c) in the limitation of an estate in tail male or in tail female, to use
+the words “in tail male” or “in tail female”, as the case requires,
+without the words “heirs male of the body”, or “heirs female of
+the body”.
