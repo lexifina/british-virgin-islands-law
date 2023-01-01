@@ -1,0 +1,15 @@
+Voluntary disposition of land how far voidable as against purchasers
+82. (1) Every voluntary disposition of land made with intent to defraud a
+subsequent purchaser is voidable at the instance of that purchaser.
+(2) For the purposes of this section, no voluntary disposition, whenever
+made, shall be deemed to have been made with intent to defraud by reason only
+that a subsequent disposition for valuable consideration was made, if such
+subsequent disposition was made after the 28th day of June, 1893.
+
+(3) In this section, the expression “disposition” includes a transfer under
+the provisions of the Title by Registration Act and also includes every mode of
+conveyance or disposition mentioned or referred to in the Act 27, Elizabeth,
+Chapter 4.
+
+PART XII
+NOTICES

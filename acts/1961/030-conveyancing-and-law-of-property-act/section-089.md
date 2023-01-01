@@ -1,0 +1,19 @@
+Aiding in untrue statement of consideration or rent
+89. Any legal practitioner or other person employed in or about the preparing
+of any deed in or upon which the full consideration money or rent reserved is
+required to be truly expressed as aforesaid, or employed for any of the parties to
+such deed in any manner about or relating to the transaction therein mentioned,
+who knowingly and wilfully inserts or expresses, or causes to be inserted or
+expressed, in or upon any such deed, any other than the full and true
+consideration money or rent directly or indirectly paid, reserved, secured, or
+agreed to be paid for the same, or who in anywise aids or assists in any of the
+acts aforesaid, shall, for every such offence, forfeit the sum of $2,400, which
+may be sued for and recovered as a debt due to the Crown. And every legal
+practitioner so offending, and being thereof lawfully convicted, shall thenceforth
+be disabled to practise as a legal practitioner:
+Provided that no party, legal practitioner, or other person shall be liable to
+any penalty, disability, or forfeiture by reason of the full consideration money or
+rent reserved not being truly expressed in or upon any deed, unless the fees
+actually paid for the same are less than would have been payable in case the full
+consideration money or rent reserved had been truly expressed according to the
+directions of this Act.

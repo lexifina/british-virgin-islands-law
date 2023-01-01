@@ -1,0 +1,4 @@
+Sufficiency of forms in First Schedule
+11. Deeds in the form of and using the expressions in the forms given in the
+First Schedule, or in the like form or using expressions to the like effect, shall, as
+regards form and expression in relation to the provisions of this Act be sufficient.
