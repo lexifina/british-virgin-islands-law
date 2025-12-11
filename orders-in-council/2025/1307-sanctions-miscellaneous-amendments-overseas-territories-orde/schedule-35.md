@@ -1,0 +1,207 @@
+# Schedule 35 Amendments to Schedule 2 to the Global Irregular Migration and Trafficking in Persons Sanctions (Overseas Territories) Order 2025
+
+1. In paragraph 3(b)(i), in the definition of “authorised officer”, in paragraph (c)—
+
+(a) omit the “or” after sub-paragraph (iii);
+
+(b) after sub-paragraph (iii) insert—
+
+> (iiia) regulation 40 (finance: disclosure to the Governor), or.
+
+2. After paragraph 12 insert—
+
+> 12A. For regulation 23 (finance: exception from prohibitions for required payments) substitute—
+
+> > Finance: exception from prohibitions for required payments
+
+> > 23. (1) This regulation applies to required payments within the meaning of paragraph (2).
+
+> > (2) A required payment is a payment which a designated person is required to make under or by virtue of any enactment which applies in the Territory to—
+
+> > (a) a government department or body,
+
+> > (b) a customs authority,
+
+> > (c) a revenue authority,
+
+> > (d) a registrar of companies,
+
+> > (e) a financial regulator,
+
+> > (f) a land authority, or
+
+> > (g) a consolidated fund.
+
+> > (3) The prohibitions in regulations 14 (asset-freeze in relation to designated persons) and 16 (making funds available for benefit of designated persons) are not contravened by a person making a required payment.
+
+> > (4) Where a required payment is made by a person other than a designated person, the prohibition in regulation 14 is not contravened by the designated person making a reimbursement payment to that person.
+
+> > (5) The reference in paragraph (3) to a person making a required payment includes a designated person, but only where they are making a required payment on their own behalf.
+
+> > (6) For the purposes of this regulation, references to a designated person are to be read as including a person who is owned or controlled directly or indirectly (within the meaning of regulation 9) by the designated person.
+
+> > (7) In this regulation—
+
+> > “designated person” has the same meaning as it has in Part 3 (finance);
+
+> > “reimbursement payment” means a repayment from the designated person to the person who made a required payment which is of the same amount as that required payment...
+
+3. After paragraph 20 insert—
+
+> 20A. In regulation 34 (finance: reporting obligations for required payments)—
+
+> (a) in paragraphs (1), (2) and (3), for “Treasury” substitute “Governor”;
+
+> (b) in paragraph (5), in the definition of “reimbursement payment”, for “23(8)” substitute “23(7)”..
+
+4. In paragraph 21, in the substitute regulation 35 (“relevant firm”)—
+
+(a) in paragraph (1), after sub-paragraph (h), insert—
+
+> (i) a high value dealer;
+
+> (j) an art market participant;
+
+> (k) an insolvency practitioner;
+
+> (l) a firm or sole practitioner (a “letting agent”) that carries out, or whose employees carry out, letting agency work.;
+
+(b) after paragraph (3) insert—
+
+> (3A) In paragraph (1), a “high value dealer” means a firm or sole trader that by way of business trades in goods (including an auctioneer dealing in goods), when the firm or sole trader makes or receives, in respect of any transaction, a payment or payments in cash of at least 10,000 euros in total, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+
+> (3B) In paragraph (1), an “art market participant” means, subject to paragraph (3C), a firm or sole practitioner that by way of business trades in, or acts as an intermediary in the sale or purchase of, works of art and the value of the transaction, or a series of linked transactions, amounts to 10,000 euros or more.
+
+> (3C) A firm or sole practitioner is not an art market participant for the purposes of paragraph (3B) in relation to the sale or storage of a work of art which is created by, or is attributable to, a member of the firm or the sole practitioner.
+
+> (3D) For the purposes of this regulation, “work of art” means—
+
+> (a) any mounted or unmounted painting, drawing, collage, decorative plaque or similar picture that was executed by hand, but does not include any technical drawing, map or plan;
+
+> (b) any original engraving, lithograph or other print which—
+
+> (i) was produced from one or more plates executed by hand by an individual who executed them without using any mechanical or photomechanical process, and
+
+> (ii) either is the only one produced from the plate or plates or is comprised in a limited edition;
+
+> (c) any original sculpture or statuary, in any material;
+
+> (d) any sculpture cast which—
+
+> (i) was produced by or under the supervision of the individual who made the mould or became entitled to it by succession on the death of that individual, and
+
+> (ii) either is the only cast produced from the mould or is comprised in a limited edition;
+
+> (e) any tapestry or other hanging which—
+
+> (i) was made by hand from an original design, and
+
+> (ii) either is the only one made from the design or is comprised in a limited edition;
+
+> (f) any ceramic executed by an individual and signed by that individual;
+
+> (g) any enamel on copper which—
+
+> (i) was executed by hand,
+
+> (ii) is signed either by the person who executed it or by someone on behalf of the studio where it was executed,
+
+> (iii) either is the only one made from the design in question or is comprised in a limited edition, and
+
+> (iv) is not comprised in an article of jewellery or an article of a kind produced by goldsmiths or silversmiths;
+
+> (h) any mounted or unmounted photograph which—
+
+> (i) was printed by or under the supervision of the photographer,
+
+> (ii) is signed by the photographer, and
+
+> (iii) either is the only print made from the exposure in question or is comprised in a limited edition.
+
+> (3E) In paragraph (1), an “insolvency practitioner” means a person that administers insolvency proceedings, including by receiving or managing the money or other property of any person subject to any form of insolvency proceedings, in accordance with any law relating to insolvency which applies for the time being in the Territory.
+
+> (3F) In paragraph (1), “letting agency work” means work—
+
+> (a) consisting of things done in response to instructions received from—
+
+> (i) a person (a “prospective landlord”) seeking to find another person to whom to let land for a term of a month or more, or
+
+> (ii) a person (a “prospective tenant”) seeking to find land to rent for a term of a month or more, and
+
+> (b) done—
+
+> (i) in relation to a prospective landlord, from the point that the prospective landlord instructs a letting agent, or
+
+> (ii) otherwise in the course of concluding an agreement for the letting of land for a term of a month or more.
+
+> (3G) For the purposes of paragraph (3F)—
+
+> “land” includes part of a building and part of any other structure;
+
+> “letting agency work” does not include the things listed in paragraph (3H) when done by, or by employees of, a firm or sole practitioner if neither the firm nor sole practitioner, nor any of their employees, does anything else within paragraph (3H).
+
+> (3H) Those things are—
+
+> (a) publishing advertisements or disseminating information;
+
+> (b) providing a means by which a prospective landlord or a prospective tenant can, in response to an advertisement or dissemination of information, make direct contact with a prospective tenant or a prospective landlord;
+
+> (c) providing a means by which a prospective landlord and a prospective tenant can communicate directly with each other;
+
+> (d) the provision of legal or notarial services by a barrister, advocate, solicitor or other legal representative communications with whom may be the subject of a claim to professional privilege.;
+
+(c) in paragraph (4)—
+
+(i) omit the “and” at the end of sub-paragraph (a);
+
+(ii) after sub-paragraph (a) insert—
+
+> (aa) in the case of a relevant firm within paragraph (1)(j)—
+
+> (i) in the course of trading, or acting as an intermediary in the sale or purchase of, works of art when the value of the transaction, or a series of linked transactions, amounts to 10,000 euros or more, or
+
+> (ii) in the course of storing works of art where the value of the works of art so stored for a person amounts to 10,000 euros or more, and.
+
+5. In paragraph 35—
+
+(a) in sub-paragraph (c), for “paragraph 1” substitute “paragraph 1(1)”;
+
+(b) after sub-paragraph (d) insert—
+
+> (da) for paragraph 11 (insolvency) substitute—
+
+> > Insolvency
+
+> > 11. (1) To enable anything to be done in connection with—
+
+> > (a) any insolvency and restructuring proceedings relating to an insolvent person, or
+
+> > (b) proceedings, under the insolvency law of any country other than the Territory, that correspond to the proceedings in paragraph (a),
+
+> > provided that any payments made directly or indirectly to a designated person are credited to a frozen account.
+
+> > (2) In this paragraph—
+
+> > “insolvency and restructuring proceedings” includes—
+
+> > any proceedings, under any law relating to insolvency for the time being in force in the Territory, whereby, for a set period of time, the creditors of an insolvent person are precluded from taking action against the insolvent person;
+
+> > any arrangement, under any such law, involving an agreement between an insolvent person and its creditors which is administered by an insolvency practitioner, and “insolvency practitioner” has the meaning given by regulation 35(3E);
+
+> > any administration procedure, under any such law, in accordance with which proceedings, actions or other steps against an insolvent person are prohibited for the purpose of allowing the insolvent person to do either or both of the following—
+
+> > reorganise assets;
+
+> > realise assets;
+
+> > any receivership procedure, under any such law, whereby a secured creditor of an insolvent person can appoint an administrative receiver to manage and sell the insolvent person’s business and assets;
+
+> > any proceedings, under any such law, for the winding up of a company but excluding any proceedings relating to the winding up of a solvent company;
+
+> > any arrangement or scheme sanctioned by a court, under any such law, between a company and its members or creditors which can be used to effect solvent reorganisation of the company or effect insolvent restructurings;
+
+> > “insolvent person” means a person (“P”), other than an individual, where—
+
+> > P is unable to pay its debts as they fall due, or
+
+> > the value of P’s assets is less than the amount of its liabilities, taking into account its contingent and prospective liabilities...
