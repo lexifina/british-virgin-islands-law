@@ -8,6 +8,8 @@ This file is written by the build on 2026-10-30, the day the source data was ret
 | --- | --- | --- | --- |
 | legislation.gov.uk (The National Archives) | <https://www.legislation.gov.uk/uksi/2007/1678/made> | 2026-10-30 | Open Government Licence v3.0 |
 | Wikidata | <https://www.wikidata.org/wiki/Q25305> | 2026-10-30 | CC0 1.0 |
+| legislation.gov.uk: Orders in Council for the Virgin Islands | <https://www.legislation.gov.uk/all?title=virgin%20islands> | 2026-11-27 | Open Government Licence v3.0 |
+| FAOLEX (FAO Legal Office), records ending `-vgb-<year>` | <https://faolex.fao.org/> | 2026-11-27 | FAO terms: non-commercial reuse with credit |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
@@ -69,3 +71,13 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - A model (Claude) wrote the parser that reads the publisher's XML; no model wrote or edited legal text.
+
+## Appended build, 2026-11-27
+
+The Orders in Council and the FAOLEX copies are appended to main as further commits by `tools/acquire/vg_build.py`, after the commits above; earlier commits are unchanged.
+
+1. `python -I tools/acquire/lguk_fetch.py`: the legislation.gov.uk feed for titles containing "Virgin Islands", and each Order's XML as made (UK tax agreement Orders and EU instruments left out). `tools/acquire/lguk_pdfs.py`: the PDF of each Order with no XML text, with its text layer.
+2. `python -I tools/acquire/faolex_fetch.py tools/acquire/faolex_vgb.txt`: the FAOLEX records listed in the public documents sitemap with slugs ending `-vgb-<year>`, each record's metadata and its PDF (policies and plans left out).
+3. `python -I tools/acquire/vg_build.py <repo>`: one commit per instrument, dated as STRUCTURE.md says; the Constitution (Amendment) Order 2015 also adds `constitution/sec-052a.md`. Instruments not taken are in `data/held.json`.
+
+One request in flight, about a second apart, with backoff on 429 or 5xx and a stop on 403 or a challenge page. No OCR is run; text layers made by the publisher from scans are marked `Text-source: publisher OCR`.

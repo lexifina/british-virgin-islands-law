@@ -1,0 +1,12 @@
+{
+  "corpus": "vg/national/acts",
+  "name": "British Virgin Islands: the Virgin Islands Constitution Order 2007 and Orders in Council made for the Virgin Islands (legislation.gov.uk), and Acts, Ordinances and subsidiary legislation as enacted or made (secondary copies from FAOLEX)",
+  "label": "British Virgin Islands",
+  "language": "en",
+  "folders": [
+    "constitution",
+    "orders-in-council",
+    "acts",
+    "subsidiary"
+  ]
+}
