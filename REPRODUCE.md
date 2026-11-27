@@ -81,3 +81,13 @@ The Orders in Council and the FAOLEX copies are appended to main as further comm
 3. `python -I tools/acquire/vg_build.py <repo>`: one commit per instrument, dated as STRUCTURE.md says; the Constitution (Amendment) Order 2015 also adds `constitution/sec-052a.md`. Instruments not taken are in `data/held.json`.
 
 One request in flight, about a second apart, with backoff on 429 or 5xx and a stop on 403 or a challenge page. No OCR is run; text layers made by the publisher from scans are marked `Text-source: publisher OCR`.
+
+## Appended build, 2026-11-27 (second pass)
+
+Further commits appended to main after the commits above; earlier commits are unchanged.
+
+1. `python -I tools/acquire/ot_fetch.py <lists>`: legislation.gov.uk items whose titles name the Overseas Territories, the Caribbean Territories, the West Indies, the Associated States, the Dependent Territories, the Colonies or the Leeward Islands, and statutory instruments whose text contains "Virgin Islands" or "Overseas Territories" (the lists come from the publisher's Atom search feed), each item's XML as made or enacted and, where there is no XML text, its PDF text layer. `python -I tools/acquire/ot_build.py <repo>`: one commit per Order that names the Virgin Islands among the territories it extends to (or amends such an Order); an Order found only by a text search is taken when it says it extends to the Virgin Islands. UK tax Orders are left out.
+2. `python -I tools/acquire/wp_fetch.py https://bviita.vg ita` and `python -I tools/acquire/wp_fetch.py https://cms.eccourts.org ecsc <searches> --only=<pattern>`: the PDFs those sites list through their public WordPress media API, filtered to Acts, statutory instruments, rules and practice directions. `python -I tools/acquire/local_build.py <repo> ita,ecsc`: one commit per instrument or direction, dated by the commencement day in the text, else the day of publication in the Gazette, else the Governor's assent, else the day made; revised editions, unofficial consolidations and copies from the Attorney General's site are left out, as are court rules not made for the Virgin Islands and directions for other Member States.
+
+Pacing as before (`tools/acquire/net.py`): one request in flight about a second apart, up to five only after clean runs, back off on 429 or 5xx, stop on 403 or a challenge page. The Telecommunications Regulatory Commission's site answered 403 and was left. No OCR is run.
+
